@@ -1,0 +1,6 @@
+framework module MgtvInteractiveMediaAds {
+  umbrella header "MgtvInteractiveMediaAds.h"
+  export *
+
+  module * { export * }
+}
