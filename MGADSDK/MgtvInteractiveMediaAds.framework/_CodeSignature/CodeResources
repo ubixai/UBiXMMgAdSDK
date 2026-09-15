@@ -16,14 +16,6 @@
 		<data>
 		WdMspuC+g9K+cGBPJCLvkcM3zNw=
 		</data>
-		<key>Headers/MGTVPreRollVideoAd.h</key>
-		<data>
-		86oucCY/rwH+EKfRquvpzRbsgY8=
-		</data>
-		<key>Headers/MGTVRewardVideoAd.h</key>
-		<data>
-		nPBMUfz8+J+hKCYumhzxonIpeLY=
-		</data>
 		<key>Headers/MGTVSDKConfig.h</key>
 		<data>
 		QbKn2I/D4oTK/+vB4yjO+8BXTuw=
@@ -42,7 +34,7 @@
 		</data>
 		<key>Headers/MgtvInteractiveMediaAds.h</key>
 		<data>
-		AChvbxU6gd/AHdxMaCmRZP2ikqc=
+		bw3/ncxHNCkwEuDbJEs9LdnpbdE=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -80,20 +72,6 @@
 			NSwcM9zPjPRGQet9m2cxJRwcf3wl2VAzopMLleMbbEY=
 			</data>
 		</dict>
-		<key>Headers/MGTVPreRollVideoAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QSnaJQk0uqqQdiSUCHrZlOoOzYEx1GnbU/nam8FspjI=
-			</data>
-		</dict>
-		<key>Headers/MGTVRewardVideoAd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			xUod6yw0uZkovVfq0oJmVOQitBZ5bzjAMt2izQB6n/U=
-			</data>
-		</dict>
 		<key>Headers/MGTVSDKConfig.h</key>
 		<dict>
 			<key>hash2</key>
@@ -126,7 +104,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FPDLDtTMqJYFjFjwgpBaHBhgzn3n1OErqMwGxDEwwpQ=
+			cYSxuyXdnJ/WnTFBIZjb5D4UfoF1eIbqbWFZ1q33qtM=
 			</data>
 		</dict>
 		<key>MGADPrivacyInfo.xcprivacy</key>

@@ -16,11 +16,9 @@
 #import <MgtvInteractiveMediaAds/MGTVWrapper.h>
 #import <MgtvInteractiveMediaAds/MGTVSDKConfig.h>
 #import <MgtvInteractiveMediaAds/MGTVSplashAd.h>
-#import <MgtvInteractiveMediaAds/MGTVPreRollVideoAd.h>
 #import <MgtvInteractiveMediaAds/MGTVNatvieAd.h>
 #import <MgtvInteractiveMediaAds/MGTVNativeExpressAd.h>
 #import <MgtvInteractiveMediaAds/MGTVNativeExpressAdView.h>
-#import <MgtvInteractiveMediaAds/MGTVRewardVideoAd.h>
 #import <MgtvInteractiveMediaAds/MgMiVideoSourceInfo.h>
 #endif
 
