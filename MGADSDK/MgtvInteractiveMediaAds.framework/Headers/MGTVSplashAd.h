@@ -167,5 +167,10 @@
  */
 - (void)biddingFailure:(NSDictionary *)info;
 
+
+
+///释放广告请求资源,用于广告对象销毁等操作
+- (void)destroy;
+
 @end
 
