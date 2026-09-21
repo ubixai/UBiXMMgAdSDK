@@ -23,6 +23,12 @@
 */
 - (void)splashAdLoadSuccess:(MGTVSplashAd *)splashAd;
 
+
+/**
+*  开屏广告素材拉取成功，建议在收到此回调后调用showInWindow方法
+*/
+- (void)splashAdDownLoadSucceed:(MGTVSplashAd *)splashAd;
+
 /**
 *  开屏广告成功展示
 */
