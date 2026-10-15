@@ -74,8 +74,18 @@
 /**
  * 获取SDK配置项，在didFinishLaunchingWithOptions中调用
  *  详解：appId - 媒体 ID
+ *  settings - SDK相关配置项
  */
 + (void)updateConfig:(NSString *)appID settings:(MGADSettings *)settings;
+
+
+/**
+ * 获取SDK配置项，在didFinishLaunchingWithOptions中调用
+ *  详解：appId - 媒体 ID
+ *  settings - SDK相关配置项
+ *  completeHandler - 初始化完成后的结果：error为nil表示成功，error有值表示失败
+ */
++ (void)updateConfig:(NSString *)appID settings:(MGADSettings *)settings completeHandler:(void (^)(NSError *error))completeHandler;
 
 
 
