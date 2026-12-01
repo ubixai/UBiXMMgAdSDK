@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = 'UBiXMMgAdSDK'
-  s.version      = '3.6.6.20261014.0'
+  s.version      = '3.6.6.20261126.0'
   s.summary      = '芒果广告联盟 iOS SDK (MgtvInteractiveMediaAds) 二进制壳包，由 UBiX 维护分发'
   s.description  = <<-DESC
     芒果广告联盟
